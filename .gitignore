@@ -1,0 +1,126 @@
+# =========================================
+# 🌍 Global (applies to entire repo)
+# =========================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+*.tmp
+*.bak
+*.old
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.rsuser
+*.sln.docstates
+
+# Logs & temp
+*.log
+logs/
+[Ll]ogs/
+tmp/
+temp/
+.cache/
+.history/
+
+# =========================================
+# 🖥️ Backend (.NET 8/9 — Clean Architecture)
+# =========================================
+# Build outputs
+backend/**/[Bb]in/
+backend/**/[Oo]bj/
+backend/**/[Bb]uild/
+backend/**/x64/
+backend/**/x86/
+backend/**/bld/
+backend/**/out/
+backend/**/[Ll]og/
+backend/**/[Ll]ogs/
+backend/**/publish/
+
+# EF Core / migrations designer files
+backend/**/Migrations/*.Designer.cs
+backend/**/Migrations/*.resx
+
+# User secrets & environment files
+backend/**/appsettings.*.json
+# backend/src/HospitalApp.Api/appsettings.json
+backend/src/HospitalApp.Api/bin/Debug/net9.0/appsettings.json
+backend/src/HospitalApp.Api/appsettings.Development.json
+backend/**/.env
+backend/**/.env.*
+backend/**/secrets.json
+
+# Packages / NuGet
+backend/**/packages/
+backend/**/.nuget/
+backend/**/project.lock.json
+backend/**/artifacts/
+backend/**/PackageCache/
+backend/**/packages.lock.json
+
+# Databases
+backend/**/*.db
+backend/**/*.sqlite
+backend/**/*.sqlite3
+backend/**/*.mdf
+backend/**/*.ldf
+
+# Test results
+backend/**/TestResults/
+backend/**/coverage/
+
+# Rider / JetBrains
+backend/.idea/
+backend/*.sln.iml
+
+# Publish profiles / deployment
+backend/**/Properties/PublishProfiles/
+backend/**/publish/
+backend/**/wwwroot/dist/
+
+# =========================================
+# 🌐 Frontend (React + Vite + TypeScript)
+# =========================================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/.cache/
+frontend/.eslintcache
+
+# Environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+frontend/.env.test.local
+
+# Logs / testing
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/coverage/
+frontend/.nyc_output/
+
+# =========================================
+# 🐳 Docker (optional)
+# =========================================
+docker-compose.override.yml
+*.pid
+*.tar
+*.pid.lock
+
+# =========================================
+# 🔒 Misc
+# =========================================
+*.lock
+*.bak
+*.tmp
+*.old
